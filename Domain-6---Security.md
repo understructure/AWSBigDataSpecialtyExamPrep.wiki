@@ -1,0 +1,1 @@
+Links are here: https://github.com/understructure/AWSBigDataSpecialtyExamPrep/blob/master/Domain_6_-_Security/README.md

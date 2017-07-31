@@ -19,12 +19,12 @@ This repository represents notes on the [A Cloud Guru lectures](https://acloud.g
 
 The following sets of notes have been reviewed, spell checked, and organized, please feel free to suggest changes through PRs!
 
-1. [Collection](Domain_1_-_Collection/README.md)
-1. [Storage](Domain_2_-_Storage/README.md)
+1. [Collection](https://github.com/understructure/AWSBigDataSpecialtyExamPrep/wiki/Domain-1---Collection)
+1. [Storage](https://github.com/understructure/AWSBigDataSpecialtyExamPrep/wiki/Domain-2---Storage)
 
 The following sets of notes are currently undergoing review.  Some of these notes were taken several months ago when they were first made available, so it's possible the lectures have changed since that time:
 
-3. [Processing](Domain_3_-_Processing/README.md)
-4. [Analysis](Domain_4_-_Analysis/README.md)
-5. [Visualization](Domain_5_-_Visualization/README.md)
-6. [Security](Domain_6_-_Security/README.md)
+3. [Processing](https://github.com/understructure/AWSBigDataSpecialtyExamPrep/wiki/Domain-3---Processing)
+4. [Analysis](https://github.com/understructure/AWSBigDataSpecialtyExamPrep/wiki/Domain-4---Analysis)
+5. [Visualization](https://github.com/understructure/AWSBigDataSpecialtyExamPrep/wiki/Domain-5---Visualization)
+6. [Security](https://github.com/understructure/AWSBigDataSpecialtyExamPrep/wiki/Domain-6---Security)

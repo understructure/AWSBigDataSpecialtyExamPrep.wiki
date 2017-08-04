@@ -21,10 +21,10 @@ The following sets of notes have been reviewed, spell checked, and organized, pl
 
 1. [Collection](https://github.com/understructure/AWSBigDataSpecialtyExamPrep/wiki/Domain-1---Collection)
 1. [Storage](https://github.com/understructure/AWSBigDataSpecialtyExamPrep/wiki/Domain-2---Storage)
+1. [Processing](https://github.com/understructure/AWSBigDataSpecialtyExamPrep/wiki/Domain-3---Processing)
 
 The following sets of notes are currently undergoing review.  Some of these notes were taken several months ago when they were first made available, so it's possible the lectures have changed since that time:
 
-3. [Processing](https://github.com/understructure/AWSBigDataSpecialtyExamPrep/wiki/Domain-3---Processing)
 4. [Analysis](https://github.com/understructure/AWSBigDataSpecialtyExamPrep/wiki/Domain-4---Analysis)
 5. [Visualization](https://github.com/understructure/AWSBigDataSpecialtyExamPrep/wiki/Domain-5---Visualization)
 6. [Security](https://github.com/understructure/AWSBigDataSpecialtyExamPrep/wiki/Domain-6---Security)
